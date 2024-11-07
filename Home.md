@@ -17,7 +17,7 @@
 <p>LifeTech is a software initiative dedicated to developing tools for physical, mental, and environmental health. Through AI and data analytics, we aim to empower individuals with accessible, personalized health solutions</p>
 
 
-# License:
+# License: 📄
 
 1. <p><strong>License Selection: GNU General Public License (GPL)</strong></p>
 
