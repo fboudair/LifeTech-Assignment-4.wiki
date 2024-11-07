@@ -10,14 +10,14 @@
 <a href="#conclusion">Coclusion</a>
 
 
-## Introduction: 📝 
+## Introduction 📝 
 
 <p><strong>LifeTech: Enhancing Health through Technology</strong></p>
 
 <p>LifeTech is a software initiative dedicated to developing tools for physical, mental, and environmental health. Through AI and data analytics, we aim to empower individuals with accessible, personalized health solutions</p>
 
 
-# License: 📄
+# License 📄
 
 1. <p><strong>License Selection: GNU General Public License (GPL)</strong></p>
 
@@ -26,14 +26,14 @@
 3. Read more [**here**](https://www.gnu.org/licenses/licenses.html)
 
 
-## Reasoning: 📝
+## Reasoning📝
 
 <p></p><strong>License Selection: GNU General Public License (GPL)</strong></p>
 
 <p>I chose the GPL license to ensure that LifeTech remains open-source and community-oriented. This license keeps all derivative work accessible, supporting our commitment to transparency and collective growth in health technology.</p>
 
 
-## Conclusion: 📝
+## Conclusion 📝
 
 <p><strong>Commitment to Openness and Impact</strong></p>
 
