@@ -1,11 +1,11 @@
 # # LifeTech-assignment4
 
 # Table of Contents📚
-<a href="#introduction">Introduction</a>
+<a<strong> href='#introduction">introduction </strong></a>
 
-<a href="#license">License</a>
+<a<strong> href="#license">License </stronge></a>
 
-<a href="#reason">Reason</a>
+<a<strong> href="#reasoning">Reasonin </strong></a>
 
 <a href="#conclusion">Coclusion</a>
 
