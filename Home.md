@@ -1,4 +1,4 @@
-## LifeTech-assignment4
+# LifeTech-assignment4
 
 # Table of Contents📚
 
@@ -11,7 +11,7 @@
 <a href="#conclusion">Coclusion</a>
 
 
-## Introduction 📝 
+# Introduction 📝 
 
 <p><strong>LifeTech: Enhancing Health through Technology</strong></p>
 
@@ -34,7 +34,7 @@
 <p>I chose the GPL license to ensure that LifeTech remains open-source and community-oriented. This license keeps all derivative work accessible, supporting our commitment to transparency and collective growth in health technology.</p>
 
 
-## Conclusion 📝
+# Conclusion 📝
 
 <p><strong>Commitment to Openness and Impact</strong></p>
 
