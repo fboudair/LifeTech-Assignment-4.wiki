@@ -27,7 +27,7 @@
 3. Read more [**here**](https://www.gnu.org/licenses/licenses.html)
 
 
-## Reasoning📝
+# Reasoning📝
 
 <p></p><strong>License Selection: GNU General Public License (GPL)</strong></p>
 
